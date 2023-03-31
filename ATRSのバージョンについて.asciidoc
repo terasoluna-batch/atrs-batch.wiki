@@ -1,0 +1,25 @@
+= ATRSのバージョンについて
+
+== ATRSとは
+
+Airline Ticket Reservation Syste（ATRS）は、TERASOLUNA Server Framework for Java（5.x）を使ったアプリケーションの作り方を学ぶための、開発者向けのサンプルアプリケーションです。 +
+TERASOLUNAは、NTTデータが https://macchinetta.github.io/[Macchinetta] をベースにカスタマイズしたフレームワークです。 +
+TERASOLUNAは、Macchinettaで公開されている https://github.com/Macchinetta/atrs-batch[ATRS-batch] をサンプルアプリケーションとして共有しています。 +
+
+== バージョン表
+
+TRASOLUNAのATRSは、Macchinettaの以下のバージョンのATRSに対応しています。
+
+
+|===
+| TERASOLUNA | Macchinetta | 備考
+
+| 5.4.2
+| 2.3.2
+| 
+
+| 5.5.0
+| 2.4.0
+|
+
+|===
